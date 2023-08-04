@@ -32,7 +32,7 @@ Request Body:
 ```
 
 
-Untuk Response sudah di pharse dan dapat disesuaikan dengan kebutuhan: 
+Untuk Response sudah disesuaikan dengan kebutuhan: 
 ```
 {
     "amount": "100",
@@ -148,7 +148,7 @@ Request Body:
     "amount":"100"
 }
 ```
-Untuk Response sudah di pharse dan dapat disesuaikan dengan kebutuhan: 
+Untuk Response sudah disesuaikan dengan kebutuhan: 
 ```
 {
     "details": {
@@ -270,7 +270,7 @@ Request Body:
     "CardHolderNm":"Ini CC buat Test"
 }
 ```
-Untuk Response sudah di pharse dalam bentuk JSON dan dapat disesuaikan dengan kebutuhan: 
+Untuk Response sudah di remaping dalam bentuk JSON dan disesuaikan dengan kebutuhan: 
 ```
 {
     "details": {
@@ -453,7 +453,7 @@ Request Body:
     "amount":"100"
 }
 ```
-Untuk Response sudah di pharse dan dapat disesuaikan dengan kebutuhan: 
+Untuk Response disesuaikan dengan kebutuhan: 
 ```
 {
     "details": {
